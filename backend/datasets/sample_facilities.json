@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "City General Hospital & Emergency Trauma Center",
+    "category": "Hospital",
+    "address": "45 Healthcare Boulevard, Central District",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "source": "Local Verified"
+  },
+  {
+    "id": 2,
+    "name": "St. Jude Metropolitan Hospital",
+    "category": "Hospital",
+    "address": "12 Richmond Circle, South Zone",
+    "latitude": 12.9602,
+    "longitude": 77.6015,
+    "source": "Local Verified"
+  },
+  {
+    "id": 3,
+    "name": "Northside District Hospital",
+    "category": "Hospital",
+    "address": "88 Ring Road, North Sector",
+    "latitude": 13.0358,
+    "longitude": 77.5970,
+    "source": "Local Verified"
+  },
+  {
+    "id": 4,
+    "name": "Central Fire & Rescue Brigade Headquarters",
+    "category": "Fire Station",
+    "address": "10 Engine House Lane, MG Road",
+    "latitude": 12.9752,
+    "longitude": 77.6094,
+    "source": "Local Verified"
+  },
+  {
+    "id": 5,
+    "name": "West Suburb Fire Rescue Station 4",
+    "category": "Fire Station",
+    "address": "22 Industrial Avenue, West Sector",
+    "latitude": 12.9810,
+    "longitude": 77.5450,
+    "source": "Local Verified"
+  },
+  {
+    "id": 6,
+    "name": "East Division Fire Response Post",
+    "category": "Fire Station",
+    "address": "5 Airport Road, Indiranagar",
+    "latitude": 12.9784,
+    "longitude": 77.6408,
+    "source": "Local Verified"
+  },
+  {
+    "id": 7,
+    "name": "Metropolitan Central Police Station",
+    "category": "Police Station",
+    "address": "1 Police Commissionerate Marg",
+    "latitude": 12.9780,
+    "longitude": 77.5925,
+    "source": "Local Verified"
+  },
+  {
+    "id": 8,
+    "name": "South Division Law & Order Precinct",
+    "category": "Police Station",
+    "address": "14 Jayanagar Main Road",
+    "latitude": 12.9298,
+    "longitude": 77.5830,
+    "source": "Local Verified"
+  },
+  {
+    "id": 9,
+    "name": "Community Red Cross Relief Camp & Cyclone Shelter",
+    "category": "Relief Shelter",
+    "address": "Stadium Grounds, Pavilion Sector",
+    "latitude": 12.9700,
+    "longitude": 77.6100,
+    "source": "Local Verified"
+  },
+  {
+    "id": 10,
+    "name": "Municipal Disaster Relief Center & Gymnasium",
+    "category": "Relief Shelter",
+    "address": "Public Park Road, East Zone",
+    "latitude": 12.9640,
+    "longitude": 77.6320,
+    "source": "Local Verified"
+  },
+  {
+    "id": 11,
+    "name": "Coastal Emergency Relief & Evacuation Center",
+    "category": "Relief Shelter",
+    "address": "Harbor Bay Community Hall",
+    "latitude": 12.9890,
+    "longitude": 77.5750,
+    "source": "Local Verified"
+  },
+  {
+    "id": 12,
+    "name": "Apex Heart & Emergency Surgical Care",
+    "category": "Hospital",
+    "address": "77 Bannerghatta Road",
+    "latitude": 12.9081,
+    "longitude": 77.5960,
+    "source": "Local Verified"
+  }
+]
